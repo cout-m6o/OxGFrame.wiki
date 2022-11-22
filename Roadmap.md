@@ -1,5 +1,5 @@
 主要計畫：
-1. 計畫規劃擴展 ILRuntime (HybridCLR) 或 toLua 則一 (目前模塊皆為拆分, 如果要先行導入自行運用也可)。
+1. 計畫規劃擴展 ILRuntime ([HybridCLR](https://github.com/focus-creative-games/hybridclr)) 或 [toLua](https://github.com/topameng/tolua) 則一 (目前模塊皆為拆分, 如果要先行導入自行運用也可)。
 2. 計畫規劃支援 AssetBundle 分組式下載。
 3. 計畫評估是否支援 Addressable (目前暫緩)。
 
