@@ -6,4 +6,3 @@
 1. UIFrame 製作 UI 時, 指定的 Canvas 將會改為使用自定義名稱的查找方式 (find name)。
 2. GSFrame 分類也會改為自定義名稱方式, 創建 Container (如果空字串則預設)。
 3. 綁定功能會擴展同名多綁定 (物件中如果同名綁定物件), 將返回物件陣列。
-4. NetFrame 擴展支援純 string receive (目前僅支援 binary)。
