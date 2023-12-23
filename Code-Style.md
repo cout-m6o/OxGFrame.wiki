@@ -1,13 +1,182 @@
+## 存取修飾符 (Access Modifier)
+
+### 屬於 [變量] 類 (Variable)
+
+public: **Lower Camel-Case**
+```C#
+public int yourValue = 10;
+```
+
+internal: **Lower Camel-Case**
+```C#
+internal int yourValue = 10;
+```
+
+protected: **_ + Lower Camel-Case**
+```C#
+protected int _yourValue = 10;
+```
+
+private: **_ + Lower Camel-Case**
+```C#
+private int _yourValue = 10;
+```
+
+### 屬於 [方法] 類 (Method)
+
+public: **Upper Camel-Case**
+```C#
+public void YourMethod() {}
+```
+
+internal: **Upper Camel-Case**
+```C#
+internal void YourMethod() {}
+```
+
+protected: **Upper Camel-Case**
+```C#
+protected void YourMethod() {}
+```
+
+private: **_ + Upper Camel-Case**
+```C#
+private void _YourMethod() {}
+```
+
+---
+
+## 類別 (Class)
+class name: **Upper Camel-Case**
+```C#
+public class Student
+{
+    public string name;
+    public int id;
+}
+```
+---
+
 ## 成員變量 (Member Variable)
-public Lower Camel-Case
+public: **Lower Camel-Case**
 ```C#
 public string name = "MyName";
 public int id = 66;
 ```
 
-protected _ + Lower Camel-Case
-private _ + Lower Camel-Case
+internal: **Lower Camel-Case**
+```C#
+internal string name = "MyName";
+internal int id = 66;
+```
+
+protected: **_ + Lower Camel-Case**
 ```C#
 protected string _name = "MyName";
+protected int _id = 66;
+```
+
+private: **_ + Lower Camel-Case**
+```C#
+private string _name = "MyName";
 private int _id = 66;
+```
+
+---
+
+## 靜態變量 (Member Variable)
+public: **Lower Camel-Case**
+```C#
+public static string name = "MyName";
+public static int id = 66;
+```
+
+internal: **Lower Camel-Case**
+```C#
+internal static string name = "MyName";
+internal static int id = 66;
+```
+
+protected: **_ + Lower Camel-Case**
+```C#
+protected static string _name = "MyName";
+protected static int _id = 66;
+```
+
+private: **_ + Lower Camel-Case**
+```C#
+private static string _name = "MyName";
+private static int _id = 66;
+```
+
+---
+
+## 常量變量 (Const Variable)
+public const: **Upper Snake-Case**
+```C#
+public const int MAX_COUNT = 64;
+```
+
+internal const: **Upper Snake-Case**
+```C#
+internal const int MAX_COUNT = 64;
+```
+
+protected: **_ + Upper Snake-Case**
+```C#
+protected const int _MAX_COUNT = 64;
+```
+
+private: **_ + Upper Snake-Case**
+```C#
+private const int _MAX_COUNT = 64;
+```
+
+---
+
+## 方法 (Method)
+public: **Upper Camel-Case**
+```C#
+public int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+internal: **Upper Camel-Case**
+```C#
+internal int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+protected: **Upper Camel-Case**
+```C#
+protected int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+private: **_ + Upper Camel-Case**
+```C#
+private int _Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+---
+
+## 枚舉 (Enum)
+enum name: **Upper Camel-Case**
+
+enum value name: **Upper Camel-Case**
+```C#
+public enum MediaType
+{
+    Audio,
+    Video
+}
 ```
