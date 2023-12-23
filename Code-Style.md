@@ -1,6 +1,6 @@
 ## 存取修飾符 (Access Modifier)
 
-### 屬於 [變量] 類 (Variable)
+### 屬於 [變量] 類 (Variables)
 
 public: **Lower Camel-Case**
 ```C#
@@ -27,7 +27,7 @@ private: **_ + Lower Camel-Case** (Start with "_")
 private int _yourValue = 10;
 ```
 
-### 屬於 [方法] 類 (Method)
+### 屬於 [方法] 類 (Methods)
 
 public: **Upper Camel-Case**
 ```C#
