@@ -12,6 +12,11 @@ internal: **Lower Camel-Case**
 internal int yourValue = 10;
 ```
 
+protected internal: **_ + Lower Camel-Case**
+```C#
+protected internal int _yourValue = 10;
+```
+
 protected: **_ + Lower Camel-Case**
 ```C#
 protected int _yourValue = 10;
@@ -32,6 +37,11 @@ public void YourMethod() {}
 internal: **Upper Camel-Case**
 ```C#
 internal void YourMethod() {}
+```
+
+protected internal: **Upper Camel-Case**
+```C#
+protected internal void YourMethod() {}
 ```
 
 protected: **Upper Camel-Case**
@@ -70,6 +80,12 @@ internal string name = "MyName";
 internal int id = 66;
 ```
 
+protected internal: **_ + Lower Camel-Case**
+```C#
+protected internal string _name = "MyName";
+protected internal int _id = 66;
+```
+
 protected: **_ + Lower Camel-Case**
 ```C#
 protected string _name = "MyName";
@@ -97,6 +113,12 @@ internal static string name = "MyName";
 internal static int id = 66;
 ```
 
+protected internal: **_ + Lower Camel-Case**
+```C#
+protected internal static string _name = "MyName";
+protected internal static int _id = 66;
+```
+
 protected: **_ + Lower Camel-Case**
 ```C#
 protected static string _name = "MyName";
@@ -120,6 +142,11 @@ public const int MAX_COUNT = 64;
 internal const: **Upper Snake-Case**
 ```C#
 internal const int MAX_COUNT = 64;
+```
+
+protected internal: **_ + Upper Snake-Case**
+```C#
+protected internal const int _MAX_COUNT = 64;
 ```
 
 protected: **_ + Upper Snake-Case**
@@ -146,6 +173,14 @@ public int Add(int a, int b)
 internal: **Upper Camel-Case**
 ```C#
 internal int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+protected internal: **Upper Camel-Case**
+```C#
+protected internal int Add(int a, int b) 
 {
     return a + b;
 }
