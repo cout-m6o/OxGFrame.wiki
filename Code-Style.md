@@ -12,17 +12,17 @@ internal: **Lower Camel-Case**
 internal int yourValue = 10;
 ```
 
-protected internal: **_ + Lower Camel-Case**
+protected internal: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected internal int _yourValue = 10;
 ```
 
-protected: **_ + Lower Camel-Case**
+protected: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected int _yourValue = 10;
 ```
 
-private: **_ + Lower Camel-Case**
+private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 private int _yourValue = 10;
 ```
@@ -49,10 +49,12 @@ protected: **Upper Camel-Case**
 protected void YourMethod() {}
 ```
 
-private: **_ + Upper Camel-Case**
+private: **_ + Upper Camel-Case** (Start with "_")
 ```C#
 private void _YourMethod() {}
 ```
+
+**成員變量與方法將會依照以上的存取修飾符規則進行套用。**
 
 ---
 
