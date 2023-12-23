@@ -207,7 +207,7 @@ private int _Add(int a, int b)
 ## 枚舉 (Enum)
 enum name: **Upper Camel-Case**
 
-### 屬於 [選項] 類 (Option)
+### 屬於 [選項] 類 (Options)
 enum value name: **Upper Camel-Case**
 ```C#
 public enum MediaType
@@ -217,7 +217,7 @@ public enum MediaType
 }
 ```
 
-### 屬於 [步驟] 類 (Step)
+### 屬於 [步驟] 類 (Steps)
 enum value name: **Upper Snake-Case**
 ```C#
 public enum PatchStep
