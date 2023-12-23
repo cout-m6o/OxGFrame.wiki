@@ -102,7 +102,7 @@ private int _id = 66;
 
 ---
 
-## 靜態變量 (Member Variable)
+## 靜態變量 (Static Variable)
 public: **Lower Camel-Case**
 ```C#
 public static string name = "MyName";
@@ -206,7 +206,7 @@ private int _Add(int a, int b)
 
 ---
 
-## 靜態方法 (Method)
+## 靜態方法 (Static Method)
 public: **Upper Camel-Case**
 ```C#
 public static int Add(int a, int b) 
