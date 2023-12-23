@@ -136,27 +136,27 @@ private static int _id = 66;
 ---
 
 ## 常量變量 (Const Variable)
-public const: **Upper Snake-Case**
+public const: **All-Upper Snake-Case**
 ```C#
 public const int MAX_COUNT = 64;
 ```
 
-internal const: **Upper Snake-Case**
+internal const: **All-Upper Snake-Case**
 ```C#
 internal const int MAX_COUNT = 64;
 ```
 
-protected internal: **_ + Upper Snake-Case**
+protected internal: **_ + All-Upper Snake-Case**
 ```C#
 protected internal const int _MAX_COUNT = 64;
 ```
 
-protected: **_ + Upper Snake-Case**
+protected: **_ + All-Upper Snake-Case**
 ```C#
 protected const int _MAX_COUNT = 64;
 ```
 
-private: **_ + Upper Snake-Case**
+private: **_ + All-Upper Snake-Case**
 ```C#
 private const int _MAX_COUNT = 64;
 ```
@@ -220,7 +220,7 @@ public enum MediaType
 ```
 
 ### 屬於 [步驟] 類 (Steps)
-enum value name: **Upper Snake-Case**
+enum value name: **All-Upper Snake-Case**
 ```C#
 public enum PatchStep
 {
