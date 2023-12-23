@@ -268,7 +268,7 @@ enum value name: **All-Upper Snake-Case**
 ```C#
 public enum PatchStep
 {
-    INIT_PATCH,
+    PATCH_PREPARE,
     CHECK_VERSION,
     UPDATE_CONFIG,
     BEGIN_DOWNLOAD,
