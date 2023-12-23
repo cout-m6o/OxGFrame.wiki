@@ -206,6 +206,49 @@ private int _Add(int a, int b)
 
 ---
 
+## 靜態方法 (Method)
+public: **Upper Camel-Case**
+```C#
+public static int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+internal: **Upper Camel-Case**
+```C#
+internal static int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+protected internal: **Upper Camel-Case**
+```C#
+protected internal static int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+protected: **Upper Camel-Case**
+```C#
+protected static int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+private: **_ + Upper Camel-Case**
+```C#
+private static int _Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+---
+
 ## 枚舉 (Enum)
 enum name: **Upper Camel-Case**
 
