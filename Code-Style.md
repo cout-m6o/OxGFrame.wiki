@@ -54,7 +54,7 @@ private: **_ + Upper Camel-Case** (Start with "_")
 private void _YourMethod() {}
 ```
 
-| **成員變量與方法將會依照以上的存取修飾符規則進行套用。** |
+| **變量與方法的命名將會依照以上的存取修飾符規則進行套用。** |
 |:-:|
 
 ---
