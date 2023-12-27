@@ -38,6 +38,11 @@ protected internal int _yourValue = 10;
 protected int _yourValue = 10;
 ```
 
+- protected private: **_ + Lower Camel-Case** (Start with "_")
+```C#
+protected private int _yourValue = 10;
+```
+
 - private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 private int _yourValue = 10;
@@ -63,6 +68,11 @@ protected internal void YourMethod() {}
 - protected: **Upper Camel-Case**
 ```C#
 protected void YourMethod() {}
+```
+
+- protected private: **Upper Camel-Case**
+```C#
+protected private void YourMethod() {}
 ```
 
 - private: **_ + Upper Camel-Case** (Start with "_")
@@ -111,6 +121,12 @@ protected string _name = "MyName";
 protected int _id = 66;
 ```
 
+- protected private: **_ + Lower Camel-Case**
+```C#
+protected private string _name = "MyName";
+protected private int _id = 66;
+```
+
 - private: **_ + Lower Camel-Case**
 ```C#
 private string _name = "MyName";
@@ -144,6 +160,12 @@ protected static string _name = "MyName";
 protected static int _id = 66;
 ```
 
+- protected private: **_ + Lower Camel-Case**
+```C#
+protected private static string _name = "MyName";
+protected private static int _id = 66;
+```
+
 - private: **_ + Lower Camel-Case**
 ```C#
 private static string _name = "MyName";
@@ -171,6 +193,11 @@ protected internal const int _MAX_COUNT = 64;
 - protected: **_ + All-Upper Snake-Case**
 ```C#
 protected const int _MAX_COUNT = 64;
+```
+
+- protected private: **_ + All-Upper Snake-Case**
+```C#
+protected private const int _MAX_COUNT = 64;
 ```
 
 - private: **_ + All-Upper Snake-Case**
@@ -208,6 +235,14 @@ protected internal int Add(int a, int b)
 - protected: **Upper Camel-Case**
 ```C#
 protected int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+- protected private: **Upper Camel-Case**
+```C#
+protected private int Add(int a, int b) 
 {
     return a + b;
 }
@@ -251,6 +286,14 @@ protected internal static int Add(int a, int b)
 - protected: **Upper Camel-Case**
 ```C#
 protected static int Add(int a, int b) 
+{
+    return a + b;
+}
+```
+
+- protected private: **Upper Camel-Case**
+```C#
+protected private static int Add(int a, int b) 
 {
     return a + b;
 }
