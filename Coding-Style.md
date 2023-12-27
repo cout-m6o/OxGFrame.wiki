@@ -1,55 +1,71 @@
-## 存取修飾符 (Access Modifier)
+## 表明參考 ([Indicate Reference](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/this?redirectedfrom=MSDN))
+- this: **this**.memberValue
+```C#
+public class Employee
+{
+    private string _name;
+    private string _alias;
+
+    public Employee(string name, string alias)
+    {
+        this._name = name;
+        this._alias = alias;
+    }
+}
+```
+
+## 存取修飾符 ([Access Modifier](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers))
 
 ### 屬於 [變量] 類 (Variables)
 
-public: **Lower Camel-Case**
+- public: **Lower Camel-Case**
 ```C#
 public int yourValue = 10;
 ```
 
-internal: **Lower Camel-Case**
+- internal: **Lower Camel-Case**
 ```C#
 internal int yourValue = 10;
 ```
 
-protected internal: **_ + Lower Camel-Case** (Start with "_")
+- protected internal: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected internal int _yourValue = 10;
 ```
 
-protected: **_ + Lower Camel-Case** (Start with "_")
+- protected: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected int _yourValue = 10;
 ```
 
-private: **_ + Lower Camel-Case** (Start with "_")
+- private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 private int _yourValue = 10;
 ```
 
 ### 屬於 [方法] 類 (Methods)
 
-public: **Upper Camel-Case**
+- public: **Upper Camel-Case**
 ```C#
 public void YourMethod() {}
 ```
 
-internal: **Upper Camel-Case**
+- internal: **Upper Camel-Case**
 ```C#
 internal void YourMethod() {}
 ```
 
-protected internal: **Upper Camel-Case**
+- protected internal: **Upper Camel-Case**
 ```C#
 protected internal void YourMethod() {}
 ```
 
-protected: **Upper Camel-Case**
+- protected: **Upper Camel-Case**
 ```C#
 protected void YourMethod() {}
 ```
 
-private: **_ + Upper Camel-Case** (Start with "_")
+- private: **_ + Upper Camel-Case** (Start with "_")
 ```C#
 private void _YourMethod() {}
 ```
@@ -60,7 +76,7 @@ private void _YourMethod() {}
 ---
 
 ## 類別 (Class)
-class name: **Upper Camel-Case**
+- class name: **Upper Camel-Case**
 ```C#
 public class Student
 {
@@ -71,31 +87,31 @@ public class Student
 ---
 
 ## 成員變量 (Member Variable)
-public: **Lower Camel-Case**
+- public: **Lower Camel-Case**
 ```C#
 public string name = "MyName";
 public int id = 66;
 ```
 
-internal: **Lower Camel-Case**
+- internal: **Lower Camel-Case**
 ```C#
 internal string name = "MyName";
 internal int id = 66;
 ```
 
-protected internal: **_ + Lower Camel-Case**
+- protected internal: **_ + Lower Camel-Case**
 ```C#
 protected internal string _name = "MyName";
 protected internal int _id = 66;
 ```
 
-protected: **_ + Lower Camel-Case**
+- protected: **_ + Lower Camel-Case**
 ```C#
 protected string _name = "MyName";
 protected int _id = 66;
 ```
 
-private: **_ + Lower Camel-Case**
+- private: **_ + Lower Camel-Case**
 ```C#
 private string _name = "MyName";
 private int _id = 66;
@@ -104,31 +120,31 @@ private int _id = 66;
 ---
 
 ## 靜態變量 (Static Variable)
-public: **Lower Camel-Case**
+- public: **Lower Camel-Case**
 ```C#
 public static string name = "MyName";
 public static int id = 66;
 ```
 
-internal: **Lower Camel-Case**
+- internal: **Lower Camel-Case**
 ```C#
 internal static string name = "MyName";
 internal static int id = 66;
 ```
 
-protected internal: **_ + Lower Camel-Case**
+- protected internal: **_ + Lower Camel-Case**
 ```C#
 protected internal static string _name = "MyName";
 protected internal static int _id = 66;
 ```
 
-protected: **_ + Lower Camel-Case**
+- protected: **_ + Lower Camel-Case**
 ```C#
 protected static string _name = "MyName";
 protected static int _id = 66;
 ```
 
-private: **_ + Lower Camel-Case**
+- private: **_ + Lower Camel-Case**
 ```C#
 private static string _name = "MyName";
 private static int _id = 66;
@@ -137,27 +153,27 @@ private static int _id = 66;
 ---
 
 ## 常量變量 (Const Variable)
-public const: **All-Upper Snake-Case**
+- public const: **All-Upper Snake-Case**
 ```C#
 public const int MAX_COUNT = 64;
 ```
 
-internal const: **All-Upper Snake-Case**
+- internal const: **All-Upper Snake-Case**
 ```C#
 internal const int MAX_COUNT = 64;
 ```
 
-protected internal: **_ + All-Upper Snake-Case**
+- protected internal: **_ + All-Upper Snake-Case**
 ```C#
 protected internal const int _MAX_COUNT = 64;
 ```
 
-protected: **_ + All-Upper Snake-Case**
+- protected: **_ + All-Upper Snake-Case**
 ```C#
 protected const int _MAX_COUNT = 64;
 ```
 
-private: **_ + All-Upper Snake-Case**
+- private: **_ + All-Upper Snake-Case**
 ```C#
 private const int _MAX_COUNT = 64;
 ```
@@ -165,7 +181,7 @@ private const int _MAX_COUNT = 64;
 ---
 
 ## 方法 (Method)
-public: **Upper Camel-Case**
+- public: **Upper Camel-Case**
 ```C#
 public int Add(int a, int b) 
 {
@@ -173,7 +189,7 @@ public int Add(int a, int b)
 }
 ```
 
-internal: **Upper Camel-Case**
+- internal: **Upper Camel-Case**
 ```C#
 internal int Add(int a, int b) 
 {
@@ -181,7 +197,7 @@ internal int Add(int a, int b)
 }
 ```
 
-protected internal: **Upper Camel-Case**
+- protected internal: **Upper Camel-Case**
 ```C#
 protected internal int Add(int a, int b) 
 {
@@ -189,7 +205,7 @@ protected internal int Add(int a, int b)
 }
 ```
 
-protected: **Upper Camel-Case**
+- protected: **Upper Camel-Case**
 ```C#
 protected int Add(int a, int b) 
 {
@@ -197,7 +213,7 @@ protected int Add(int a, int b)
 }
 ```
 
-private: **_ + Upper Camel-Case**
+- private: **_ + Upper Camel-Case**
 ```C#
 private int _Add(int a, int b) 
 {
@@ -208,7 +224,7 @@ private int _Add(int a, int b)
 ---
 
 ## 靜態方法 (Static Method)
-public: **Upper Camel-Case**
+- public: **Upper Camel-Case**
 ```C#
 public static int Add(int a, int b) 
 {
@@ -216,7 +232,7 @@ public static int Add(int a, int b)
 }
 ```
 
-internal: **Upper Camel-Case**
+- internal: **Upper Camel-Case**
 ```C#
 internal static int Add(int a, int b) 
 {
@@ -224,7 +240,7 @@ internal static int Add(int a, int b)
 }
 ```
 
-protected internal: **Upper Camel-Case**
+- protected internal: **Upper Camel-Case**
 ```C#
 protected internal static int Add(int a, int b) 
 {
@@ -232,7 +248,7 @@ protected internal static int Add(int a, int b)
 }
 ```
 
-protected: **Upper Camel-Case**
+- protected: **Upper Camel-Case**
 ```C#
 protected static int Add(int a, int b) 
 {
@@ -240,7 +256,7 @@ protected static int Add(int a, int b)
 }
 ```
 
-private: **_ + Upper Camel-Case**
+- private: **_ + Upper Camel-Case**
 ```C#
 private static int _Add(int a, int b) 
 {
@@ -251,10 +267,15 @@ private static int _Add(int a, int b)
 ---
 
 ## 枚舉 (Enum)
-enum name: **Upper Camel-Case**
+- enum name: **Upper Camel-Case**
+```C#
+public enum LoginStep 
+{
+}
+```
 
 ### 屬於 [選項] 類 (Options)
-enum value name: **Upper Camel-Case**
+- enum value name: **Upper Camel-Case**
 ```C#
 public enum MediaType
 {
@@ -264,7 +285,7 @@ public enum MediaType
 ```
 
 ### 屬於 [步驟] 類 (Steps)
-enum value name: **All-Upper Snake-Case**
+- enum value name: **All-Upper Snake-Case**
 ```C#
 public enum PatchStep
 {
