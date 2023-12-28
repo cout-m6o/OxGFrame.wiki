@@ -115,13 +115,13 @@ protected internal string _name = "MyName";
 protected internal int _id = 66;
 ```
 
-- protected: **_ + Lower Camel-Case**
+- protected: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected string _name = "MyName";
 protected int _id = 66;
 ```
 
-- protected private: **_ + Lower Camel-Case**
+- protected private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected private string _name = "MyName";
 protected private int _id = 66;
