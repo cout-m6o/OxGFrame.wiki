@@ -335,7 +335,7 @@ public enum PlayMode
 }
 ```
 
-### 屬於 [步驟或狀態] 類 (Steps or Status)
+### 屬於 [步驟或狀態] 類 (Steps or Statuses)
 - enum value name: **All-Upper Snake-Case**
 ```C#
 public enum PatchStep
