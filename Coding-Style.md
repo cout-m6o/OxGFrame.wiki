@@ -320,14 +320,22 @@ public enum LoginStep
 ### 屬於 [選項] 類 (Options)
 - enum value name: **Upper Camel-Case**
 ```C#
-public enum MediaType
+public enum SoundType
 {
-    Audio,
-    Video
+    Sole,
+    SoundEffect
+}
+
+public enum PlayMode
+{
+    EditorSimulateMode,
+    OfflineMode,
+    HostMode,
+    WebGLMode
 }
 ```
 
-### 屬於 [步驟] 類 (Steps)
+### 屬於 [步驟或狀態] 類 (Steps or Status)
 - enum value name: **All-Upper Snake-Case**
 ```C#
 public enum PatchStep
@@ -338,5 +346,14 @@ public enum PatchStep
     BEGIN_DOWNLOAD,
     DOWNLOAD_OVER,
     PATCH_DONE
+}
+
+public enum NetStatus 
+{
+    CONNECTING,
+    CONNECTED,
+    CONNECTION_ERROR,
+    DISCONNECTED,
+    RECONNECTING
 }
 ```
