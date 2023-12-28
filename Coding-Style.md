@@ -109,7 +109,7 @@ internal string name = "MyName";
 internal int id = 66;
 ```
 
-- protected internal: **_ + Lower Camel-Case**
+- protected internal: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected internal string _name = "MyName";
 protected internal int _id = 66;
@@ -127,7 +127,7 @@ protected private string _name = "MyName";
 protected private int _id = 66;
 ```
 
-- private: **_ + Lower Camel-Case**
+- private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 private string _name = "MyName";
 private int _id = 66;
@@ -148,25 +148,25 @@ internal static string name = "MyName";
 internal static int id = 66;
 ```
 
-- protected internal: **_ + Lower Camel-Case**
+- protected internal: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected internal static string _name = "MyName";
 protected internal static int _id = 66;
 ```
 
-- protected: **_ + Lower Camel-Case**
+- protected: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected static string _name = "MyName";
 protected static int _id = 66;
 ```
 
-- protected private: **_ + Lower Camel-Case**
+- protected private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 protected private static string _name = "MyName";
 protected private static int _id = 66;
 ```
 
-- private: **_ + Lower Camel-Case**
+- private: **_ + Lower Camel-Case** (Start with "_")
 ```C#
 private static string _name = "MyName";
 private static int _id = 66;
@@ -185,22 +185,22 @@ public const int MAX_COUNT = 64;
 internal const int MAX_COUNT = 64;
 ```
 
-- protected internal: **_ + All-Upper Snake-Case**
+- protected internal: **_ + All-Upper Snake-Case** (Start with "_")
 ```C#
 protected internal const int _MAX_COUNT = 64;
 ```
 
-- protected: **_ + All-Upper Snake-Case**
+- protected: **_ + All-Upper Snake-Case** (Start with "_")
 ```C#
 protected const int _MAX_COUNT = 64;
 ```
 
-- protected private: **_ + All-Upper Snake-Case**
+- protected private: **_ + All-Upper Snake-Case** (Start with "_")
 ```C#
 protected private const int _MAX_COUNT = 64;
 ```
 
-- private: **_ + All-Upper Snake-Case**
+- private: **_ + All-Upper Snake-Case** (Start with "_")
 ```C#
 private const int _MAX_COUNT = 64;
 ```
@@ -248,7 +248,7 @@ protected private int Add(int a, int b)
 }
 ```
 
-- private: **_ + Upper Camel-Case**
+- private: **_ + Upper Camel-Case** (Start with "_")
 ```C#
 private int _Add(int a, int b) 
 {
@@ -299,7 +299,7 @@ protected private static int Add(int a, int b)
 }
 ```
 
-- private: **_ + Upper Camel-Case**
+- private: **_ + Upper Camel-Case** (Start with "_")
 ```C#
 private static int _Add(int a, int b) 
 {
