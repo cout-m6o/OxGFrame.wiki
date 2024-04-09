@@ -85,6 +85,13 @@ private void _YourMethod() {}
 
 ---
 
+## 接口 (Interface)
+- interface name: **I + Upper Camel-Case** (Start with I)
+```C#
+public interface INetTip {}
+```
+---
+
 ## 類別 (Class)
 - class name: **Upper Camel-Case**
 ```C#
