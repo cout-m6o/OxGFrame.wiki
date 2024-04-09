@@ -85,13 +85,6 @@ private void _YourMethod() {}
 
 ---
 
-## 接口 (Interface)
-- interface name: **I + Upper Camel-Case** (Start with I)
-```C#
-public interface INetTip {}
-```
----
-
 ## 類別 (Class)
 - class name: **Upper Camel-Case**
 ```C#
@@ -101,6 +94,15 @@ public class Student
     public int id;
 }
 ```
+
+---
+
+## 接口 (Interface)
+- interface name: **I + Upper Camel-Case** (Start with I)
+```C#
+public interface INetTip {}
+```
+
 ---
 
 ## 成員變量 (Member Variable)
