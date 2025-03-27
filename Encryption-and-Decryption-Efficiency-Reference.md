@@ -44,11 +44,11 @@
 |                | DecryptBytes (File)        | 1.2085              |
 |                | EncryptFile (WriteFile)    | 1.4926              |
 |                | DecryptFile (WriteFile)    | 1.2041              |
-| **HT2XORPlus** | DecryptStream              | 1.6194              |
+| **HT2XORPlus** | DecryptStream              | 1.549              |
 |                | EncryptBytes (Data)        | 0.9433              |
-|                | DecryptBytes (Data)        | 1.083               |
+|                | DecryptBytes (Data)        | 1.0643               |
 |                | EncryptBytes (File)        | 1.7825              |
-|                | DecryptBytes (File)        | 1.7579              |
+|                | DecryptBytes (File)        | 1.6779              |
 |                | EncryptFile (WriteFile)    | 2.4292              |
 |                | DecryptFile (WriteFile)    | 2.2353              |
 | **OffsetXOR**  | DecryptStream              | 1.4236              |
