@@ -48,7 +48,7 @@
 |                | EncryptBytes (Data)        | 0.9433              |
 |                | DecryptBytes (Data)        | 1.0643               |
 |                | EncryptBytes (File)        | 1.7825              |
-|                | DecryptBytes (File)        | 1.6779              |
+|                | DecryptBytes (File)        | 1.7629              |
 |                | EncryptFile (WriteFile)    | 2.4292              |
 |                | DecryptFile (WriteFile)    | 2.2353              |
 | **OffsetXOR**  | DecryptStream              | 1.4236              |
