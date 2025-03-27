@@ -37,7 +37,7 @@
 |             | DecryptBytes (File)         | 1                   |
 |             | EncryptFile (WriteFile)     | 2                   |
 |             | DecryptFile (WriteFile)     | 2                   |
-| **HT2XOR**   | DecryptStream               | 1                   |
+| **HT2XOR**   | DecryptStream               | 0                   |
 |             | EncryptBytes (Data)         | 0                   |
 |             | DecryptBytes (Data)         | 0                   |
 |             | EncryptBytes (File)         | 1                   |
@@ -46,17 +46,17 @@
 |             | DecryptFile (WriteFile)     | 1                   |
 | **HT2XORPlus** | DecryptStream             | 1                   |
 |             | EncryptBytes (Data)         | 0                   |
-|             | DecryptBytes (Data)         | 1                   |
-|             | EncryptBytes (File)         | 2                   |
+|             | DecryptBytes (Data)         | 0                   |
+|             | EncryptBytes (File)         | 1                   |
 |             | DecryptBytes (File)         | 1                   |
 |             | EncryptFile (WriteFile)     | 2                   |
 |             | DecryptFile (WriteFile)     | 2                   |
 | **OffsetXOR** | DecryptStream             | 1                   |
 |             | EncryptBytes (Data)         | 2                   |
-|             | DecryptBytes (Data)         | 0                   |
+|             | DecryptBytes (Data)         | 1                   |
 |             | EncryptBytes (File)         | 1                   |
 |             | DecryptBytes (File)         | 1                   |
-|             | EncryptFile (WriteFile)     | 6                   |
+|             | EncryptFile (WriteFile)     | 5                   |
 |             | DecryptFile (WriteFile)     | 4                   |
 
 ---
