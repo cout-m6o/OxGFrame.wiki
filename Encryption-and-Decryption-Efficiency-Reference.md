@@ -1,4 +1,4 @@
-### AES, ChaCha20, XXTEA 比較表
+### AES, ChaCha20, XXTEA 比較表 (1MB Tests)
 
 | Algorithm    | Test Item                  | Execution Time (ms) |
 |--------------|----------------------------|---------------------|
@@ -26,7 +26,7 @@
 
 ---
 
-### XOR, HT2XOR, HT2XORPlus, OffsetXOR 比較表
+### XOR, HT2XOR, HT2XORPlus, OffsetXOR 比較表 (1MB Tests)
 
 | Algorithm      | Test Item                  | Execution Time (ms) |
 |----------------|----------------------------|---------------------|
@@ -61,7 +61,7 @@
 
 ---
 
-### Offset 比較表
+### Offset 比較表 (1MB Tests)
 
 | Algorithm | Test Item                  | Execution Time (ms) |
 |-----------|----------------------------|---------------------|
