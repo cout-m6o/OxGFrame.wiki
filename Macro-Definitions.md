@@ -1,7 +1,7 @@
 # English
 
 ## AssetLoader
-  - Packaging-related (Forced mode switching):
+  - Building-related (Forced mode switching):
     - OXGFRAME_OFFLINE_MODE (Offline mode)
     - OXGFRAME_HOST_MODE (Online mode)
     - OXGFRAME_WEBGL_MODE (WebGL mode)
