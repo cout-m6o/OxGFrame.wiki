@@ -1,3 +1,5 @@
+CPU: i7-6900K CPU @ 3.20GHz (16 CPUs)
+
 ### AES, ChaCha20, XXTEA 比較表 (1MB Tests)
 
 | Algorithm    | Test Item                  | Execution Time (ms) |
