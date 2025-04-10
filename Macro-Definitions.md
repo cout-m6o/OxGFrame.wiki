@@ -4,6 +4,7 @@
   - Building-related (Forced mode switching):
     - OXGFRAME_OFFLINE_MODE (Offline mode)
     - OXGFRAME_HOST_MODE (Online mode)
+    - OXGFRAME_WEAK_HOST_MODE (Weak Online mode)
     - OXGFRAME_WEBGL_MODE (WebGL mode)
     - OXGFRAME_WEBGL_REMOTE_MODE (WebGL online mode)
 
@@ -39,6 +40,7 @@
   - 打包相關 (強制切換該模式)：
     - OXGFRAME_OFFLINE_MODE (離線模式)
     - OXGFRAME_HOST_MODE (聯機模式)
+    - OXGFRAME_WEAK_HOST_MODE (弱聯機模式)
     - OXGFRAME_WEBGL_MODE (WebGL 模式)
     - OXGFRAME_WEBGL_REMOTE_MODE (WebGL 聯機模式)
 
