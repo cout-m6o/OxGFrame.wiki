@@ -7,6 +7,7 @@
     - OXGFRAME_WEAK_HOST_MODE (Weak Online mode)
     - OXGFRAME_WEBGL_MODE (WebGL mode)
     - OXGFRAME_WEBGL_REMOTE_MODE (WebGL online mode)
+    - OXGFRAME_CUSTOM_MODE (Custom mode)
 
 ## Hotfixer
   - If HybridCLR is disabled, activation is recommended:
@@ -43,6 +44,7 @@
     - OXGFRAME_WEAK_HOST_MODE (弱聯機模式)
     - OXGFRAME_WEBGL_MODE (WebGL 模式)
     - OXGFRAME_WEBGL_REMOTE_MODE (WebGL 聯機模式)
+    - OXGFRAME_CUSTOM_MODE (自定義模式)
 
 ## Hotfixer
  - 如有關閉 HyrbirdCLR 建議激活
