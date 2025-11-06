@@ -10,7 +10,7 @@
     - OXGFRAME_CUSTOM_MODE (Custom mode)
 
 ## Hotfixer
-  - If HybridCLR is disabled, activation is recommended:
+  - If HybridCLR is disabled, you must activate it:
     - OXGFRAME_HYBRIDCLR_DISABLED
 
 ## CoreFrame
