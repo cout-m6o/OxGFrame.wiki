@@ -47,7 +47,7 @@
     - OXGFRAME_CUSTOM_MODE (自定義模式)
 
 ## Hotfixer
- - 如有關閉 HyrbirdCLR 建議激活
+ - 如有關閉 HyrbirdCLR 必須激活
    - OXGFRAME_HYBRIDCLR_DISABLED
 
 ## CoreFrame
